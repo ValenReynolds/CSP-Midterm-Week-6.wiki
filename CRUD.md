@@ -1,7 +1,7 @@
 # Create, Read, Update, Delete
 
-Generally speaking CRUD operations refer to input and output activities with a device such as file storage.
-In HTTP web actions, the GET (read), PUT (create and update), and DELETE (delete) methods are also CRUD operations
+Generally speaking CRUD operations refer to input and output activities with a device such as file storage or a database.
+In HTTP web actions, the GET (read), PUT (create and update), and DELETE (delete) methods are also CRUD operations. Examples of each case are described below.
 
 ## Create
 
